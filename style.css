@@ -363,3 +363,19 @@ table.results{width:100%;border-collapse:collapse;background:var(--card);border:
 .btg-shout--home{margin:0 0 16px;padding:16px 18px}
 .btg-shout--home h2{font-size:1.35rem;margin:0 0 6px}
 .btg-shout--home .btg-shout-winners{font-size:1.15rem}
+
+/* Episode 19 donation QR block */
+.donate-box{margin:14px 0 16px;padding:16px 18px;border-radius:14px;border:2px solid var(--gold);background:rgba(6,34,24,.06)}
+.donate-box h4{margin:0 0 8px;color:var(--green-dk);font-family:var(--head);letter-spacing:.04em;text-transform:uppercase}
+.donate-box p{margin:0 0 8px}
+.donate-qrs{display:flex;flex-wrap:wrap;gap:22px;align-items:flex-start;margin:12px 0 8px}
+.donate-qrs figure{margin:0;text-align:center;max-width:180px}
+.donate-qrs img{width:140px;height:140px;object-fit:contain;display:block;margin:0 auto;background:#fff;padding:6px;border-radius:8px;border:1px solid var(--line)}
+.donate-qrs figcaption{font-size:.85em;margin-top:6px;line-height:1.35}
+.donate-url{display:block;font-size:.75em;opacity:.8;word-break:break-all}
+.donate-contact{font-size:.9em;margin:8px 0 0}
+.ep-links-note{font-size:.9em;opacity:.85;margin:8px 0}
+@media (max-width:520px){
+  .donate-qrs{justify-content:center}
+  .donate-qrs img{width:160px;height:160px}
+}
