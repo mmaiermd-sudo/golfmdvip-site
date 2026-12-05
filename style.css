@@ -379,3 +379,10 @@ table.results{width:100%;border-collapse:collapse;background:var(--card);border:
   .donate-qrs{justify-content:center}
   .donate-qrs img{width:160px;height:160px}
 }
+
+/* Contributor pick cards on Weekly Picks. One card fills the row.
+   A second card sits beside the first from 700px up. */
+.picks-contrib{display:grid;grid-template-columns:1fr;gap:10px;margin:.4em 0 1em}
+@media (min-width:700px){
+  .picks-contrib:has(> figure:nth-child(2)){grid-template-columns:1fr 1fr}
+}
