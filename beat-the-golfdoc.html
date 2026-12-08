@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Beat the GolfDoc | Golden Helmets &amp; Green Jackets Podcast</title>
-<meta name="description" content="Beat the GolfDoc Week 14 is open: 5 championship games, the championship poll, and Week 13 results. Just for bragging rights!">
+<meta name="description" content="Beat the GolfDoc Week 14 is open: 5 championship games, the championship poll, the Heisman poll, and Week 13 results. Just for bragging rights!">
 <meta property="og:title" content="Beat the GolfDoc | Golden Helmets &amp; Green Jackets Podcast">
-<meta property="og:description" content="Beat the GolfDoc Week 14 is open: 5 championship games, the championship poll, and Week 13 results. Just for bragging rights!">
+<meta property="og:description" content="Beat the GolfDoc Week 14 is open: 5 championship games, the championship poll, the Heisman poll, and Week 13 results. Just for bragging rights!">
 <meta property="og:image" content="img/banner_full.jpg">
 <meta name="theme-color" content="#062218">
 <link rel="icon" href="img/avatar_192.png">
@@ -181,6 +181,14 @@
 <p id="champ-summary" class="champ-summary" aria-live="polite"></p>
 <button type="button" class="btn btn-outline btn-sm" id="champ-retry" hidden>Try again</button>
 </div>
+</div>
+</div>
+<div class="champ-block" id="heisman-poll">
+<h2>Who should win the 2026 Heisman?</h2>
+<p>GolfDoc&#x27;s fan poll. Who should win the 2026 Heisman, and who do you think will win? Finalists were announced Dec 7. The ceremony is Saturday, Dec 12. Just for bragging rights.</p>
+<div class="champ-card">
+<iframe class="champ-frame" title="GolfDoc Heisman Poll 2026" src="https://docs.google.com/forms/d/e/1FAIpQLScYUBenpPfBnaEXgLX4_0bjzHFuIL4VtzIJCMgFowK-Uly4iQ/viewform?embedded=true"></iframe>
+<div class="btns" style="margin:12px 0 0"><a class="btn btn-gold" style="font-size:1.15rem;padding:14px 28px" href="https://docs.google.com/forms/d/e/1FAIpQLScYUBenpPfBnaEXgLX4_0bjzHFuIL4VtzIJCMgFowK-Uly4iQ/viewform" target="_blank" rel="noopener">Vote in the Heisman poll</a></div>
 </div>
 </div>
 <h2 id="week-13-results" style="margin-top:36px">Week 13 results</h2><span id="week-12-results"></span>
@@ -797,7 +805,7 @@
 <script>
 (function () {
   var hash = location.hash;
-  if (['#week-14', '#week-13-results', '#week-13-winners', '#week-12-results', '#week-12-winners', '#week-11-results', '#week-11-winners'].indexOf(hash) < 0) return;
+  if (['#heisman-poll', '#week-14', '#week-13-results', '#week-13-winners', '#week-12-results', '#week-12-winners', '#week-11-results', '#week-11-winners'].indexOf(hash) < 0) return;
   var target = document.querySelector(hash);
   var live = document.getElementById('live');
   if (!target) return;
