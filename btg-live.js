@@ -586,11 +586,14 @@
     var total = rows.length;
     var beating = Number(snapshot.beating_golfdoc);
     if (!isFinite(beating)) beating = 0;
+    var counterText = snapshot.hide_counts
+      ? ('Week ' + snapshot.week + ' is final.')
+      : (beating + ' of ' + total + ' players beating the GolfDoc');
     return {
       label: snapshot.title || ('Week ' + snapshot.week),
       asOfLabel: snapshot.as_of || '',
       periodic: true,
-      counterText: beating + ' of ' + total + ' players beating the GolfDoc',
+      counterText: counterText,
       golfdocPoints: Number(snapshot.golfdoc_points) || 0,
       beating: beating,
       total: total,
@@ -749,35 +752,41 @@
       inFlight = true;
       if (refreshBtn) refreshBtn.disabled = true;
       fetchJson(pointerUrl, true).then(function (pointer) {
+        if (pointer && pointer.final && pointer.snapshot) {
+          return fetchJson(pointer.snapshot, true).then(function (snapshot) {
+            root.setAttribute('data-source', 'snapshot');
+            render(root, viewFromSnapshot(snapshot));
+          });
+        }
         var picksUrl = pointer && pointer.picks;
         if (!picksUrl) throw new Error('missing picks');
         return fetchJson(picksUrl, true).then(function (week) {
           return { pointer: pointer, week: week };
-        });
-      }).then(function (loaded) {
-        var urls = feedUrls(loaded.week);
-        if (!urls.length) throw new Error('missing feed');
-        return Promise.all(urls.map(function (url) { return fetchJson(url, false); })).then(function (payloads) {
-          var parsed = parseEspn(loaded.week, mergeEspnPayloads(payloads));
-          var matched = (loaded.week.games || []).some(function (game) {
-            return parsed[game.id] && !parsed[game.id].missing;
-          });
-          if (!matched) throw new Error('no matched games');
-          var board = grade(loaded.week, parsed);
-          root.setAttribute('data-source', 'espn');
-          root.removeAttribute('data-espn-error');
-          render(root, boardView(board, formatAsOfCT(new Date()), false));
-        }).catch(function (err) {
-          root.setAttribute('data-espn-error', String(err && err.message ? err.message : err));
-          var snapshotUrl = loaded.pointer && loaded.pointer.snapshot;
-          if (!snapshotUrl) throw new Error('no snapshot');
-          return fetchJson(snapshotUrl, true).then(function (snapshot) {
-            root.setAttribute('data-source', 'snapshot');
-            var asOfLabel = snapshot.as_of || formatAsOfCT(new Date());
-            render(root, viewFromSnapshot(snapshot));
-            if (asOf && asOfLabel) {
-              asOf.textContent = 'As of ' + asOfLabel + '. Scores update periodically.';
-            }
+        }).then(function (loaded) {
+          var urls = feedUrls(loaded.week);
+          if (!urls.length) throw new Error('missing feed');
+          return Promise.all(urls.map(function (url) { return fetchJson(url, false); })).then(function (payloads) {
+            var parsed = parseEspn(loaded.week, mergeEspnPayloads(payloads));
+            var matched = (loaded.week.games || []).some(function (game) {
+              return parsed[game.id] && !parsed[game.id].missing;
+            });
+            if (!matched) throw new Error('no matched games');
+            var board = grade(loaded.week, parsed);
+            root.setAttribute('data-source', 'espn');
+            root.removeAttribute('data-espn-error');
+            render(root, boardView(board, formatAsOfCT(new Date()), false));
+          }).catch(function (err) {
+            root.setAttribute('data-espn-error', String(err && err.message ? err.message : err));
+            var snapshotUrl = loaded.pointer && loaded.pointer.snapshot;
+            if (!snapshotUrl) throw new Error('no snapshot');
+            return fetchJson(snapshotUrl, true).then(function (snapshot) {
+              root.setAttribute('data-source', 'snapshot');
+              var asOfLabel = snapshot.as_of || formatAsOfCT(new Date());
+              render(root, viewFromSnapshot(snapshot));
+              if (asOf && asOfLabel) {
+                asOf.textContent = 'As of ' + asOfLabel + '. Scores update periodically.';
+              }
+            });
           });
         });
       }).catch(function () {

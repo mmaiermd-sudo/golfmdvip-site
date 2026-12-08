@@ -1,7 +1,7 @@
 {
   "schema": "btg-live-week/1",
-  "week": 13,
-  "label": "Week 13",
-  "picks": "data/btg-week13-picks.json",
-  "snapshot": "data/btg-live-week13.json"
+  "week": 14,
+  "label": "Week 14",
+  "final": true,
+  "snapshot": "data/btg-live-week14.json"
 }
