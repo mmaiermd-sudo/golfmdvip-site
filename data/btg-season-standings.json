@@ -16,18 +16,18 @@
    "qualified": true
   },
   {
-   "rank": "T2",
-   "call_sign": "Texas Hoss",
-   "avg": 7.0,
-   "total": 49.0,
-   "weeks": 7,
-   "w14": "5",
+   "rank": "2",
+   "call_sign": "Red raiders natty",
+   "avg": 8.25,
+   "total": 33.0,
+   "weeks": 4,
+   "w14": "9",
    "w15": "",
    "w16": "12.0",
    "qualified": true
   },
   {
-   "rank": "T2",
+   "rank": "T3",
    "call_sign": "Team Cignetti",
    "avg": 7.0,
    "total": 49.0,
@@ -38,14 +38,14 @@
    "qualified": true
   },
   {
-   "rank": "T2",
-   "call_sign": "Red raiders natty",
+   "rank": "T3",
+   "call_sign": "Texas Hoss",
    "avg": 7.0,
-   "total": 21.0,
-   "weeks": 3,
-   "w14": "9",
+   "total": 49.0,
+   "weeks": 7,
+   "w14": "5",
    "w15": "",
-   "w16": "",
+   "w16": "12.0",
    "qualified": true
   },
   {
@@ -61,23 +61,23 @@
   },
   {
    "rank": "T6",
-   "call_sign": "The ZTW Show",
-   "avg": 6.8,
-   "total": 34.0,
-   "weeks": 5,
-   "w14": "9",
-   "w15": "",
-   "w16": "10.0",
-   "qualified": true
-  },
-  {
-   "rank": "T6",
    "call_sign": "River Rat",
    "avg": 6.8,
    "total": 34.0,
    "weeks": 5,
    "w14": "5",
    "w15": "7",
+   "w16": "10.0",
+   "qualified": true
+  },
+  {
+   "rank": "T6",
+   "call_sign": "The ZTW Show",
+   "avg": 6.8,
+   "total": 34.0,
+   "weeks": 5,
+   "w14": "9",
+   "w15": "",
    "w16": "10.0",
    "qualified": true
   },
@@ -182,13 +182,13 @@
   },
   {
    "rank": "T17",
-   "call_sign": "kdawg",
+   "call_sign": "Iceman",
    "avg": 6.33,
    "total": 19.0,
    "weeks": 3,
-   "w14": "7",
+   "w14": "",
    "w15": "",
-   "w16": "",
+   "w16": "6.0",
    "qualified": true
   },
   {
@@ -203,7 +203,18 @@
    "qualified": true
   },
   {
-   "rank": "19",
+   "rank": "T17",
+   "call_sign": "kdawg",
+   "avg": 6.33,
+   "total": 19.0,
+   "weeks": 3,
+   "w14": "7",
+   "w15": "",
+   "w16": "",
+   "qualified": true
+  },
+  {
+   "rank": "20",
    "call_sign": "Chilly’s Prize Pix",
    "avg": 6.29,
    "total": 44.0,
@@ -214,7 +225,7 @@
    "qualified": true
   },
   {
-   "rank": "T20",
+   "rank": "T21",
    "call_sign": "Uncle Buck",
    "avg": 6.25,
    "total": 50.0,
@@ -225,7 +236,7 @@
    "qualified": true
   },
   {
-   "rank": "T20",
+   "rank": "T21",
    "call_sign": "Saint/Tiger",
    "avg": 6.25,
    "total": 25.0,
@@ -236,7 +247,7 @@
    "qualified": true
   },
   {
-   "rank": "22",
+   "rank": "23",
    "call_sign": "Epic Picks",
    "avg": 6.14,
    "total": 43.0,
@@ -247,7 +258,7 @@
    "qualified": true
   },
   {
-   "rank": "23",
+   "rank": "24",
    "call_sign": "SUPERDAVE",
    "avg": 6.0,
    "total": 18.0,
@@ -258,29 +269,7 @@
    "qualified": true
   },
   {
-   "rank": "T24",
-   "call_sign": "Stark Naked",
-   "avg": 5.86,
-   "total": 41.0,
-   "weeks": 7,
-   "w14": "6",
-   "w15": "7",
-   "w16": "6.0",
-   "qualified": true
-  },
-  {
-   "rank": "T24",
-   "call_sign": "Sunshine",
-   "avg": 5.86,
-   "total": 41.0,
-   "weeks": 7,
-   "w14": "7",
-   "w15": "",
-   "w16": "8.0",
-   "qualified": true
-  },
-  {
-   "rank": "T24",
+   "rank": "T25",
    "call_sign": "Dr. Stag",
    "avg": 5.86,
    "total": 41.0,
@@ -291,18 +280,29 @@
    "qualified": true
   },
   {
-   "rank": "T27",
-   "call_sign": "GOOSE",
-   "avg": 5.83,
-   "total": 35.0,
-   "weeks": 6,
-   "w14": "3",
-   "w15": "",
-   "w16": "",
+   "rank": "T25",
+   "call_sign": "Stark Naked",
+   "avg": 5.86,
+   "total": 41.0,
+   "weeks": 7,
+   "w14": "6",
+   "w15": "7",
+   "w16": "6.0",
    "qualified": true
   },
   {
-   "rank": "T27",
+   "rank": "T25",
+   "call_sign": "Sunshine",
+   "avg": 5.86,
+   "total": 41.0,
+   "weeks": 7,
+   "w14": "7",
+   "w15": "",
+   "w16": "8.0",
+   "qualified": true
+  },
+  {
+   "rank": "T28",
    "call_sign": "BOB Burnt Orange Boys",
    "avg": 5.83,
    "total": 35.0,
@@ -313,7 +313,7 @@
    "qualified": true
   },
   {
-   "rank": "T27",
+   "rank": "T28",
    "call_sign": "CMoore",
    "avg": 5.83,
    "total": 35.0,
@@ -324,29 +324,18 @@
    "qualified": true
   },
   {
-   "rank": "T30",
-   "call_sign": "Weldo",
-   "avg": 5.75,
-   "total": 23.0,
-   "weeks": 4,
-   "w14": "5",
+   "rank": "T28",
+   "call_sign": "GOOSE",
+   "avg": 5.83,
+   "total": 35.0,
+   "weeks": 6,
+   "w14": "3",
    "w15": "",
    "w16": "",
    "qualified": true
   },
   {
-   "rank": "T30",
-   "call_sign": "Megatron",
-   "avg": 5.75,
-   "total": 23.0,
-   "weeks": 4,
-   "w14": "",
-   "w15": "",
-   "w16": "6.0",
-   "qualified": true
-  },
-  {
-   "rank": "T30",
+   "rank": "T31",
    "call_sign": "Lizzie J",
    "avg": 5.75,
    "total": 23.0,
@@ -357,7 +346,18 @@
    "qualified": true
   },
   {
-   "rank": "T30",
+   "rank": "T31",
+   "call_sign": "Megatron",
+   "avg": 5.75,
+   "total": 23.0,
+   "weeks": 4,
+   "w14": "",
+   "w15": "",
+   "w16": "6.0",
+   "qualified": true
+  },
+  {
+   "rank": "T31",
    "call_sign": "Viewshk",
    "avg": 5.75,
    "total": 23.0,
@@ -368,18 +368,18 @@
    "qualified": true
   },
   {
-   "rank": "T34",
-   "call_sign": "The Friendly Leprechaun ☘️",
-   "avg": 5.67,
-   "total": 17.0,
-   "weeks": 3,
-   "w14": "",
+   "rank": "T31",
+   "call_sign": "Weldo",
+   "avg": 5.75,
+   "total": 23.0,
+   "weeks": 4,
+   "w14": "5",
    "w15": "",
    "w16": "",
    "qualified": true
   },
   {
-   "rank": "T34",
+   "rank": "T35",
    "call_sign": "King Of The Castle",
    "avg": 5.67,
    "total": 34.0,
@@ -390,7 +390,18 @@
    "qualified": true
   },
   {
-   "rank": "36",
+   "rank": "T35",
+   "call_sign": "The Friendly Leprechaun ☘️",
+   "avg": 5.67,
+   "total": 17.0,
+   "weeks": 3,
+   "w14": "",
+   "w15": "",
+   "w16": "",
+   "qualified": true
+  },
+  {
+   "rank": "37",
    "call_sign": "Turkey",
    "avg": 5.62,
    "total": 45.0,
@@ -401,7 +412,7 @@
    "qualified": true
   },
   {
-   "rank": "T37",
+   "rank": "T38",
    "call_sign": "Herb",
    "avg": 5.57,
    "total": 39.0,
@@ -412,7 +423,7 @@
    "qualified": true
   },
   {
-   "rank": "T37",
+   "rank": "T38",
    "call_sign": "The Saturday Surgeon",
    "avg": 5.57,
    "total": 39.0,
@@ -423,7 +434,7 @@
    "qualified": true
   },
   {
-   "rank": "39",
+   "rank": "40",
    "call_sign": "Farmvoy",
    "avg": 5.5,
    "total": 33.0,
@@ -434,29 +445,7 @@
    "qualified": true
   },
   {
-   "rank": "T40",
-   "call_sign": "cmuell",
-   "avg": 5.33,
-   "total": 16.0,
-   "weeks": 3,
-   "w14": "",
-   "w15": "",
-   "w16": "",
-   "qualified": true
-  },
-  {
-   "rank": "T40",
-   "call_sign": "LSU knife/gun club",
-   "avg": 5.33,
-   "total": 32.0,
-   "weeks": 6,
-   "w14": "4",
-   "w15": "4",
-   "w16": "8.0",
-   "qualified": true
-  },
-  {
-   "rank": "T40",
+   "rank": "T41",
    "call_sign": "Honey Badger",
    "avg": 5.33,
    "total": 32.0,
@@ -467,7 +456,29 @@
    "qualified": true
   },
   {
-   "rank": "T43",
+   "rank": "T41",
+   "call_sign": "LSU knife/gun club",
+   "avg": 5.33,
+   "total": 32.0,
+   "weeks": 6,
+   "w14": "4",
+   "w15": "4",
+   "w16": "8.0",
+   "qualified": true
+  },
+  {
+   "rank": "T41",
+   "call_sign": "cmuell",
+   "avg": 5.33,
+   "total": 16.0,
+   "weeks": 3,
+   "w14": "",
+   "w15": "",
+   "w16": "",
+   "qualified": true
+  },
+  {
+   "rank": "T44",
    "call_sign": "Big Dawg Sanford",
    "avg": 5.25,
    "total": 21.0,
@@ -478,7 +489,7 @@
    "qualified": true
   },
   {
-   "rank": "T43",
+   "rank": "T44",
    "call_sign": "Loondawg",
    "avg": 5.25,
    "total": 21.0,
@@ -489,7 +500,7 @@
    "qualified": true
   },
   {
-   "rank": "T43",
+   "rank": "T44",
    "call_sign": "SHK",
    "avg": 5.25,
    "total": 21.0,
@@ -500,7 +511,7 @@
    "qualified": true
   },
   {
-   "rank": "T43",
+   "rank": "T44",
    "call_sign": "Sruthi",
    "avg": 5.25,
    "total": 21.0,
@@ -511,7 +522,7 @@
    "qualified": true
   },
   {
-   "rank": "47",
+   "rank": "48",
    "call_sign": "Hurbie",
    "avg": 5.17,
    "total": 31.0,
@@ -522,7 +533,18 @@
    "qualified": true
   },
   {
-   "rank": "T48",
+   "rank": "T49",
+   "call_sign": "CDog",
+   "avg": 5.14,
+   "total": 36.0,
+   "weeks": 7,
+   "w14": "6",
+   "w15": "6",
+   "w16": "6.0",
+   "qualified": true
+  },
+  {
+   "rank": "T49",
    "call_sign": "GOAT 🐐",
    "avg": 5.14,
    "total": 36.0,
@@ -533,7 +555,7 @@
    "qualified": true
   },
   {
-   "rank": "T48",
+   "rank": "T49",
    "call_sign": "Petpad",
    "avg": 5.14,
    "total": 36.0,
@@ -544,18 +566,7 @@
    "qualified": true
   },
   {
-   "rank": "T50",
-   "call_sign": "CDog",
-   "avg": 5.0,
-   "total": 30.0,
-   "weeks": 6,
-   "w14": "6",
-   "w15": "6",
-   "w16": "",
-   "qualified": true
-  },
-  {
-   "rank": "T50",
+   "rank": "52",
    "call_sign": "Sandstorm Spur",
    "avg": 5.0,
    "total": 15.0,
@@ -566,7 +577,7 @@
    "qualified": true
   },
   {
-   "rank": "52",
+   "rank": "53",
    "call_sign": "T3",
    "avg": 4.86,
    "total": 34.0,
@@ -577,7 +588,7 @@
    "qualified": true
   },
   {
-   "rank": "53",
+   "rank": "54",
    "call_sign": "Dirty Joe",
    "avg": 4.83,
    "total": 29.0,
@@ -588,7 +599,7 @@
    "qualified": true
   },
   {
-   "rank": "54",
+   "rank": "55",
    "call_sign": "Industrial Rehab",
    "avg": 4.75,
    "total": 19.0,
@@ -599,7 +610,7 @@
    "qualified": true
   },
   {
-   "rank": "55",
+   "rank": "56",
    "call_sign": "Colton",
    "avg": 4.6,
    "total": 23.0,
@@ -610,7 +621,7 @@
    "qualified": true
   },
   {
-   "rank": "56",
+   "rank": "57",
    "call_sign": "Righteous Anatomicity",
    "avg": 4.5,
    "total": 18.0,
@@ -621,18 +632,7 @@
    "qualified": true
   },
   {
-   "rank": "T57",
-   "call_sign": "Tosin",
-   "avg": 4.25,
-   "total": 17.0,
-   "weeks": 4,
-   "w14": "2",
-   "w15": "",
-   "w16": "",
-   "qualified": true
-  },
-  {
-   "rank": "T57",
+   "rank": "T58",
    "call_sign": "Ham because what is yam",
    "avg": 4.25,
    "total": 17.0,
@@ -643,7 +643,18 @@
    "qualified": true
   },
   {
-   "rank": "59",
+   "rank": "T58",
+   "call_sign": "Tosin",
+   "avg": 4.25,
+   "total": 17.0,
+   "weeks": 4,
+   "w14": "2",
+   "w15": "",
+   "w16": "",
+   "qualified": true
+  },
+  {
+   "rank": "60",
    "call_sign": "The Only Colors",
    "avg": 4.2,
    "total": 21.0,
@@ -654,7 +665,7 @@
    "qualified": true
   },
   {
-   "rank": "60",
+   "rank": "61",
    "call_sign": "Tennis wizard",
    "avg": 4.17,
    "total": 25.0,
@@ -665,29 +676,7 @@
    "qualified": true
   },
   {
-   "rank": "T61",
-   "call_sign": "TommyBoy",
-   "avg": 4.0,
-   "total": 16.0,
-   "weeks": 4,
-   "w14": "",
-   "w15": "",
-   "w16": "",
-   "qualified": true
-  },
-  {
-   "rank": "T61",
-   "call_sign": "Apple",
-   "avg": 4.0,
-   "total": 16.0,
-   "weeks": 4,
-   "w14": "",
-   "w15": "",
-   "w16": "4.0",
-   "qualified": true
-  },
-  {
-   "rank": "T61",
+   "rank": "T62",
    "call_sign": "GOLFDOC",
    "avg": 4.0,
    "total": 32.0,
@@ -698,7 +687,7 @@
    "qualified": true
   },
   {
-   "rank": "T61",
+   "rank": "T62",
    "call_sign": "SJR",
    "avg": 4.0,
    "total": 24.0,
@@ -709,7 +698,29 @@
    "qualified": true
   },
   {
-   "rank": "T61",
+   "rank": "T62",
+   "call_sign": "Apple",
+   "avg": 4.0,
+   "total": 16.0,
+   "weeks": 4,
+   "w14": "",
+   "w15": "",
+   "w16": "4.0",
+   "qualified": true
+  },
+  {
+   "rank": "T62",
+   "call_sign": "TommyBoy",
+   "avg": 4.0,
+   "total": 16.0,
+   "weeks": 4,
+   "w14": "",
+   "w15": "",
+   "w16": "",
+   "qualified": true
+  },
+  {
+   "rank": "T62",
    "call_sign": "Miami Cuban",
    "avg": 4.0,
    "total": 12.0,
@@ -720,7 +731,7 @@
    "qualified": true
   },
   {
-   "rank": "66",
+   "rank": "67",
    "call_sign": "Dr AK21",
    "avg": 3.75,
    "total": 15.0,
@@ -731,7 +742,7 @@
    "qualified": true
   },
   {
-   "rank": "67",
+   "rank": "68",
    "call_sign": "Ronsboys",
    "avg": 3.67,
    "total": 22.0,
@@ -742,7 +753,7 @@
    "qualified": true
   },
   {
-   "rank": "68",
+   "rank": "69",
    "call_sign": "Cuban’s Doc",
    "avg": 3.6,
    "total": 18.0,
@@ -753,7 +764,7 @@
    "qualified": true
   },
   {
-   "rank": "69",
+   "rank": "70",
    "call_sign": "The Cuban Doc",
    "avg": 3.29,
    "total": 23.0,
@@ -798,6 +809,17 @@
   },
   {
    "rank": "",
+   "call_sign": "brookie cookie",
+   "avg": 7.0,
+   "total": 7.0,
+   "weeks": 1,
+   "w14": "",
+   "w15": "",
+   "w16": "",
+   "qualified": false
+  },
+  {
+   "rank": "",
    "call_sign": "Hawk",
    "avg": 7.0,
    "total": 7.0,
@@ -820,17 +842,6 @@
   },
   {
    "rank": "",
-   "call_sign": "brookie cookie",
-   "avg": 7.0,
-   "total": 7.0,
-   "weeks": 1,
-   "w14": "",
-   "w15": "",
-   "w16": "",
-   "qualified": false
-  },
-  {
-   "rank": "",
    "call_sign": "GOIRISH",
    "avg": 6.5,
    "total": 13.0,
@@ -842,9 +853,20 @@
   },
   {
    "rank": "",
-   "call_sign": "Iceman",
-   "avg": 6.5,
-   "total": 13.0,
+   "call_sign": "Coach Cig",
+   "avg": 6.0,
+   "total": 12.0,
+   "weeks": 2,
+   "w14": "5",
+   "w15": "",
+   "w16": "",
+   "qualified": false
+  },
+  {
+   "rank": "",
+   "call_sign": "Laddermsn",
+   "avg": 6.0,
+   "total": 12.0,
    "weeks": 2,
    "w14": "",
    "w15": "",
@@ -858,17 +880,6 @@
    "total": 6.0,
    "weeks": 1,
    "w14": "",
-   "w15": "",
-   "w16": "",
-   "qualified": false
-  },
-  {
-   "rank": "",
-   "call_sign": "Coach Cig",
-   "avg": 6.0,
-   "total": 12.0,
-   "weeks": 2,
-   "w14": "5",
    "w15": "",
    "w16": "",
    "qualified": false
@@ -901,17 +912,6 @@
    "avg": 6.0,
    "total": 6.0,
    "weeks": 1,
-   "w14": "",
-   "w15": "",
-   "w16": "",
-   "qualified": false
-  },
-  {
-   "rank": "",
-   "call_sign": "Laddermsn",
-   "avg": 6.0,
-   "total": 12.0,
-   "weeks": 2,
    "w14": "",
    "w15": "",
    "w16": "",
@@ -974,6 +974,17 @@
   },
   {
    "rank": "",
+   "call_sign": "MP",
+   "avg": 5.0,
+   "total": 10.0,
+   "weeks": 2,
+   "w14": "",
+   "w15": "",
+   "w16": "",
+   "qualified": false
+  },
+  {
+   "rank": "",
    "call_sign": "Beezy",
    "avg": 5.0,
    "total": 5.0,
@@ -1000,17 +1011,6 @@
    "avg": 5.0,
    "total": 5.0,
    "weeks": 1,
-   "w14": "",
-   "w15": "",
-   "w16": "",
-   "qualified": false
-  },
-  {
-   "rank": "",
-   "call_sign": "MP",
-   "avg": 5.0,
-   "total": 10.0,
-   "weeks": 2,
    "w14": "",
    "w15": "",
    "w16": "",
@@ -1062,6 +1062,17 @@
   },
   {
    "rank": "",
+   "call_sign": "Local George",
+   "avg": 4.0,
+   "total": 8.0,
+   "weeks": 2,
+   "w14": "",
+   "w15": "4",
+   "w16": "",
+   "qualified": false
+  },
+  {
+   "rank": "",
    "call_sign": "Jermmmm",
    "avg": 4.0,
    "total": 4.0,
@@ -1079,17 +1090,6 @@
    "weeks": 1,
    "w14": "",
    "w15": "",
-   "w16": "",
-   "qualified": false
-  },
-  {
-   "rank": "",
-   "call_sign": "Local George",
-   "avg": 4.0,
-   "total": 8.0,
-   "weeks": 2,
-   "w14": "",
-   "w15": "4",
    "w16": "",
    "qualified": false
   },
@@ -1120,6 +1120,17 @@
    "call_sign": "Vince Young",
    "avg": 3.5,
    "total": 7.0,
+   "weeks": 2,
+   "w14": "",
+   "w15": "",
+   "w16": "",
+   "qualified": false
+  },
+  {
+   "rank": "",
+   "call_sign": "SBM",
+   "avg": 3.0,
+   "total": 6.0,
    "weeks": 2,
    "w14": "",
    "w15": "",
@@ -1205,17 +1216,6 @@
   },
   {
    "rank": "",
-   "call_sign": "SBM",
-   "avg": 3.0,
-   "total": 6.0,
-   "weeks": 2,
-   "w14": "",
-   "w15": "",
-   "w16": "",
-   "qualified": false
-  },
-  {
-   "rank": "",
    "call_sign": "Tito",
    "avg": 3.0,
    "total": 3.0,
@@ -1238,6 +1238,17 @@
   },
   {
    "rank": "",
+   "call_sign": "SB10",
+   "avg": 2.0,
+   "total": 4.0,
+   "weeks": 2,
+   "w14": "",
+   "w15": "",
+   "w16": "",
+   "qualified": false
+  },
+  {
+   "rank": "",
    "call_sign": "BK",
    "avg": 2.0,
    "total": 2.0,
@@ -1253,17 +1264,6 @@
    "avg": 2.0,
    "total": 2.0,
    "weeks": 1,
-   "w14": "",
-   "w15": "",
-   "w16": "",
-   "qualified": false
-  },
-  {
-   "rank": "",
-   "call_sign": "SB10",
-   "avg": 2.0,
-   "total": 4.0,
-   "weeks": 2,
    "w14": "",
    "w15": "",
    "w16": "",
@@ -1329,5 +1329,10 @@
    "season_avg": "6.3750",
    "weeks": "8"
   }
+ ],
+ "late_week16_included": [
+  "CDog",
+  "Iceman",
+  "Red raiders natty"
  ]
 }
