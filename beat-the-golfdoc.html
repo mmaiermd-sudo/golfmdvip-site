@@ -110,6 +110,23 @@
 @media (max-width:420px){
   .btg-week-tabs{grid-template-columns:1fr 1fr}
 }
+
+/* 2026 Heisman congratulations card */
+.heisman-card{margin:8px 0 28px;background:linear-gradient(160deg,#0D3325 0%,var(--green-xdk) 70%);color:#E9F2EC;border:2px solid rgba(201,151,0,.7);border-radius:16px;padding:22px 20px 20px;box-shadow:var(--shadow)}
+.heisman-card .eyebrow{color:var(--gold-lt)}
+.heisman-card h2{color:var(--gold);margin:6px 0 8px}
+.heisman-card p{margin:0 0 12px;color:#E9F2EC}
+.heisman-meta{margin:0 0 16px;color:var(--gold-lt);font-weight:600}
+.heisman-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 16px}
+.heisman-stat{background:#0A2A1E;border:1px solid #1E4A39;border-radius:12px;padding:12px 10px;text-align:center}
+.heisman-stat strong{display:block;font-family:Oswald,Inter,sans-serif;font-size:1.55rem;color:var(--gold);line-height:1.1}
+.heisman-stat span{display:block;margin-top:4px;font-size:.82rem;color:#BFD3C8}
+.heisman-card ul{margin:0;padding:0 0 0 1.15em}
+.heisman-card li{margin:0 0 8px}
+.heisman-card li:last-child{margin-bottom:0}
+@media (max-width:640px){
+  .heisman-stats{grid-template-columns:1fr}
+}
 </style>
 </head>
 <body>
@@ -201,14 +218,23 @@
 </div>
 </div>
 </div>
-<div class="champ-block" id="heisman-poll">
-<h2>Who should win the 2026 Heisman?</h2>
-<p>GolfDoc&#x27;s fan poll. Who should win the 2026 Heisman, and who do you think will win? Finalists were announced Dec 7. The ceremony is Saturday, Dec 12. Just for bragging rights.</p>
-<div class="champ-card">
-<iframe class="champ-frame" title="GolfDoc Heisman Poll 2026" src="https://docs.google.com/forms/d/e/1FAIpQLScYUBenpPfBnaEXgLX4_0bjzHFuIL4VtzIJCMgFowK-Uly4iQ/viewform?embedded=true"></iframe>
-<div class="btns" style="margin:12px 0 0"><a class="btn btn-gold" style="font-size:1.15rem;padding:14px 28px" href="https://docs.google.com/forms/d/e/1FAIpQLScYUBenpPfBnaEXgLX4_0bjzHFuIL4VtzIJCMgFowK-Uly4iQ/viewform" target="_blank" rel="noopener">Vote in the Heisman poll</a></div>
-</div>
-</div>
+<article class="heisman-card" id="heisman-winner">
+  <span class="eyebrow">2026 Heisman Trophy</span>
+  <h2>Congratulations to Jeremiah Smith — 2026 Heisman Trophy Winner</h2>
+  <p class="heisman-meta">Junior WR, Ohio State · 6&#x27;4&#x22;, 222 lbs · Miami Gardens, FL</p>
+  <p>Announced Saturday, Dec 12, 2026 as the 92nd Heisman Trophy winner.</p>
+  <div class="heisman-stats" aria-label="Jeremiah Smith 2026 season stats">
+    <div class="heisman-stat"><strong>94</strong><span>Receptions</span></div>
+    <div class="heisman-stat"><strong>1,572</strong><span>Receiving yards, national best</span></div>
+    <div class="heisman-stat"><strong>20</strong><span>TD catches, Big Ten record and national best</span></div>
+  </div>
+  <ul>
+    <li>Historic voting: 2,341 points and 618 first-place votes, named on 96.35% of ballots, the highest share in Heisman history.</li>
+    <li>Finished ahead of Utah QB Devon Dampier (1,844), Wake Forest QB Gio Lopez (623), and Miami QB Darian Mensah (286).</li>
+    <li>Ohio State&#x27;s 8th Heisman, tying USC for the most all-time, and the first Buckeye since Troy Smith in 2006.</li>
+    <li>Swept the Heisman, Maxwell, Walter Camp, and Biletnikoff awards, joining DeVonta Smith as the only two players ever to win all four in one season.</li>
+  </ul>
+</article>
 <div class="btg-standings" id="standings">
 <h2>Standings</h2>
 <p class="btg-standings-lead">Tap a week to see that week&#x27;s individual and team standings. Current opens on Week 16 and the updated season standings through Week 16. Call signs only.</p>
@@ -1003,7 +1029,7 @@
 <script>
 (function () {
   var hash = location.hash;
-  if (['#heisman-poll', '#standings', '#season-standings', '#team-standings', '#week-16-results', '#week-16-winners', '#week-15-results', '#week-15-teams', '#week-14-results', '#week-14-winners', '#week-14', '#week-13-results', '#week-13-winners', '#week-12-results', '#week-12-winners', '#week-11-results', '#week-11-winners', '#southwest-durham-turkey-bowl'].indexOf(hash) < 0) return;
+  if (['#heisman-winner', '#standings', '#season-standings', '#team-standings', '#week-16-results', '#week-16-winners', '#week-15-results', '#week-15-teams', '#week-14-results', '#week-14-winners', '#week-14', '#week-13-results', '#week-13-winners', '#week-12-results', '#week-12-winners', '#week-11-results', '#week-11-winners', '#southwest-durham-turkey-bowl'].indexOf(hash) < 0) return;
   var target = document.querySelector(hash);
   var live = document.getElementById('live');
   if (!target) return;
