@@ -1,0 +1,515 @@
+{
+ "schema": "btg-live/1",
+ "week": 16,
+ "title": "Beat the GolfDoc Week 16 — Final standings",
+ "as_of": "Final",
+ "generated_at": "2026-12-21T12:00:00-06:00",
+ "hide_counts": true,
+ "scoring": "Week 16 final, double points. Call signs only. GolfDoc went 3-2 against the spread and scored 6. All three parlays missed. Late entries included for CDog, Iceman, and Red raiders natty.",
+ "source_scores": "Week 16 final results",
+ "games_final": 5,
+ "games_total": 5,
+ "golfdoc_points": 6,
+ "golfdoc_live": 6,
+ "max_points": 0,
+ "games": [
+  {
+   "game": "Alabama vs Cincinnati",
+   "short": "ALA vs CIN",
+   "golfdoc_pick": "Cincinnati +13.5",
+   "kickoff": "Fri 1:30 PM CT",
+   "state": "FINAL",
+   "detail": "Final",
+   "score": "ALA 37 · CIN 27",
+   "golfdoc_side": "cover"
+  },
+  {
+   "game": "Indiana at BYU",
+   "short": "IU at BYU",
+   "golfdoc_pick": "Indiana +1.5",
+   "kickoff": "Fri 7:00 PM CT",
+   "state": "FINAL",
+   "detail": "Final",
+   "score": "BYU 31 · IU 21",
+   "golfdoc_side": "fail"
+  },
+  {
+   "game": "Iowa at Tennessee",
+   "short": "IOWA at TENN",
+   "golfdoc_pick": "Iowa +4.5",
+   "kickoff": "Sat 11:00 AM CT",
+   "state": "FINAL",
+   "detail": "Final",
+   "score": "IOWA 25 · TENN 24",
+   "golfdoc_side": "cover"
+  },
+  {
+   "game": "Boise State at Texas",
+   "short": "BOISE at TEX",
+   "golfdoc_pick": "Texas -18.5",
+   "kickoff": "Sat 2:30 PM CT",
+   "state": "FINAL",
+   "detail": "Final",
+   "score": "TEX 44 · BOISE 18",
+   "golfdoc_side": "cover"
+  },
+  {
+   "game": "Texas Tech at Miami",
+   "short": "TTU at MIA",
+   "golfdoc_pick": "Miami -7.5",
+   "kickoff": "Sat 6:30 PM CT",
+   "state": "FINAL",
+   "detail": "Final",
+   "score": "MIA 35 · TTU 33 2OT",
+   "golfdoc_side": "fail"
+  }
+ ],
+ "parlays": {
+  "Fairway Finder": {
+   "status": "MISS",
+   "if_current_scores_hold": "MISS"
+  },
+  "GolfDoc Special": {
+   "status": "MISS",
+   "if_current_scores_hold": "MISS"
+  },
+  "Golden Domer": {
+   "status": "MISS",
+   "if_current_scores_hold": "MISS"
+  }
+ },
+ "individual": [
+  {
+   "rank": "1",
+   "call_sign": "LimRic",
+   "points": 16,
+   "live_points_if_current_scores_hold": 16,
+   "max_possible": 16,
+   "vs_golfdoc": 10
+  },
+  {
+   "rank": "T2",
+   "call_sign": "Big D",
+   "points": 12,
+   "live_points_if_current_scores_hold": 12,
+   "max_possible": 12,
+   "vs_golfdoc": 6
+  },
+  {
+   "rank": "T2",
+   "call_sign": "Chilly’s Prize Pix",
+   "points": 12,
+   "live_points_if_current_scores_hold": 12,
+   "max_possible": 12,
+   "vs_golfdoc": 6
+  },
+  {
+   "rank": "T2",
+   "call_sign": "DBREEZY",
+   "points": 12,
+   "live_points_if_current_scores_hold": 12,
+   "max_possible": 12,
+   "vs_golfdoc": 6
+  },
+  {
+   "rank": "T2",
+   "call_sign": "Dread",
+   "points": 12,
+   "live_points_if_current_scores_hold": 12,
+   "max_possible": 12,
+   "vs_golfdoc": 6
+  },
+  {
+   "rank": "T2",
+   "call_sign": "Great Dane",
+   "points": 12,
+   "live_points_if_current_scores_hold": 12,
+   "max_possible": 12,
+   "vs_golfdoc": 6
+  },
+  {
+   "rank": "T2",
+   "call_sign": "Operator 1",
+   "points": 12,
+   "live_points_if_current_scores_hold": 12,
+   "max_possible": 12,
+   "vs_golfdoc": 6
+  },
+  {
+   "rank": "T2",
+   "call_sign": "Red raiders natty",
+   "points": 12,
+   "live_points_if_current_scores_hold": 12,
+   "max_possible": 12,
+   "vs_golfdoc": 6
+  },
+  {
+   "rank": "T2",
+   "call_sign": "Texas Hoss",
+   "points": 12,
+   "live_points_if_current_scores_hold": 12,
+   "max_possible": 12,
+   "vs_golfdoc": 6
+  },
+  {
+   "rank": "T2",
+   "call_sign": "Viewshk",
+   "points": 12,
+   "live_points_if_current_scores_hold": 12,
+   "max_possible": 12,
+   "vs_golfdoc": 6
+  },
+  {
+   "rank": "T11",
+   "call_sign": "Hurbie",
+   "points": 10,
+   "live_points_if_current_scores_hold": 10,
+   "max_possible": 10,
+   "vs_golfdoc": 4
+  },
+  {
+   "rank": "T11",
+   "call_sign": "Josh",
+   "points": 10,
+   "live_points_if_current_scores_hold": 10,
+   "max_possible": 10,
+   "vs_golfdoc": 4
+  },
+  {
+   "rank": "T11",
+   "call_sign": "Ladderman",
+   "points": 10,
+   "live_points_if_current_scores_hold": 10,
+   "max_possible": 10,
+   "vs_golfdoc": 4
+  },
+  {
+   "rank": "T11",
+   "call_sign": "Larrygc87",
+   "points": 10,
+   "live_points_if_current_scores_hold": 10,
+   "max_possible": 10,
+   "vs_golfdoc": 4
+  },
+  {
+   "rank": "T11",
+   "call_sign": "Lizzie J",
+   "points": 10,
+   "live_points_if_current_scores_hold": 10,
+   "max_possible": 10,
+   "vs_golfdoc": 4
+  },
+  {
+   "rank": "T11",
+   "call_sign": "putman",
+   "points": 10,
+   "live_points_if_current_scores_hold": 10,
+   "max_possible": 10,
+   "vs_golfdoc": 4
+  },
+  {
+   "rank": "T11",
+   "call_sign": "River Rat",
+   "points": 10,
+   "live_points_if_current_scores_hold": 10,
+   "max_possible": 10,
+   "vs_golfdoc": 4
+  },
+  {
+   "rank": "T11",
+   "call_sign": "Sruthi",
+   "points": 10,
+   "live_points_if_current_scores_hold": 10,
+   "max_possible": 10,
+   "vs_golfdoc": 4
+  },
+  {
+   "rank": "T11",
+   "call_sign": "Team Cignetti",
+   "points": 10,
+   "live_points_if_current_scores_hold": 10,
+   "max_possible": 10,
+   "vs_golfdoc": 4
+  },
+  {
+   "rank": "T11",
+   "call_sign": "The ZTW Show",
+   "points": 10,
+   "live_points_if_current_scores_hold": 10,
+   "max_possible": 10,
+   "vs_golfdoc": 4
+  },
+  {
+   "rank": "T11",
+   "call_sign": "Turkey",
+   "points": 10,
+   "live_points_if_current_scores_hold": 10,
+   "max_possible": 10,
+   "vs_golfdoc": 4
+  },
+  {
+   "rank": "T11",
+   "call_sign": "Uncle Buck",
+   "points": 10,
+   "live_points_if_current_scores_hold": 10,
+   "max_possible": 10,
+   "vs_golfdoc": 4
+  },
+  {
+   "rank": "T23",
+   "call_sign": "Boomer",
+   "points": 8,
+   "live_points_if_current_scores_hold": 8,
+   "max_possible": 8,
+   "vs_golfdoc": 2
+  },
+  {
+   "rank": "T23",
+   "call_sign": "CMoore",
+   "points": 8,
+   "live_points_if_current_scores_hold": 8,
+   "max_possible": 8,
+   "vs_golfdoc": 2
+  },
+  {
+   "rank": "T23",
+   "call_sign": "Dirty Joe",
+   "points": 8,
+   "live_points_if_current_scores_hold": 8,
+   "max_possible": 8,
+   "vs_golfdoc": 2
+  },
+  {
+   "rank": "T23",
+   "call_sign": "El Presidente",
+   "points": 8,
+   "live_points_if_current_scores_hold": 8,
+   "max_possible": 8,
+   "vs_golfdoc": 2
+  },
+  {
+   "rank": "T23",
+   "call_sign": "Haak Attack",
+   "points": 8,
+   "live_points_if_current_scores_hold": 8,
+   "max_possible": 8,
+   "vs_golfdoc": 2
+  },
+  {
+   "rank": "T23",
+   "call_sign": "Honey Badger",
+   "points": 8,
+   "live_points_if_current_scores_hold": 8,
+   "max_possible": 8,
+   "vs_golfdoc": 2
+  },
+  {
+   "rank": "T23",
+   "call_sign": "LSU knife/gun club",
+   "points": 8,
+   "live_points_if_current_scores_hold": 8,
+   "max_possible": 8,
+   "vs_golfdoc": 2
+  },
+  {
+   "rank": "T23",
+   "call_sign": "Petpad",
+   "points": 8,
+   "live_points_if_current_scores_hold": 8,
+   "max_possible": 8,
+   "vs_golfdoc": 2
+  },
+  {
+   "rank": "T23",
+   "call_sign": "Saint/Tiger",
+   "points": 8,
+   "live_points_if_current_scores_hold": 8,
+   "max_possible": 8,
+   "vs_golfdoc": 2
+  },
+  {
+   "rank": "T23",
+   "call_sign": "Sunshine",
+   "points": 8,
+   "live_points_if_current_scores_hold": 8,
+   "max_possible": 8,
+   "vs_golfdoc": 2
+  },
+  {
+   "rank": "T23",
+   "call_sign": "SUPERDAVE",
+   "points": 8,
+   "live_points_if_current_scores_hold": 8,
+   "max_possible": 8,
+   "vs_golfdoc": 2
+  },
+  {
+   "rank": "T23",
+   "call_sign": "T3",
+   "points": 8,
+   "live_points_if_current_scores_hold": 8,
+   "max_possible": 8,
+   "vs_golfdoc": 2
+  },
+  {
+   "rank": "T23",
+   "call_sign": "The Saturday Surgeon",
+   "points": 8,
+   "live_points_if_current_scores_hold": 8,
+   "max_possible": 8,
+   "vs_golfdoc": 2
+  },
+  {
+   "rank": "T23",
+   "call_sign": "Vero",
+   "points": 8,
+   "live_points_if_current_scores_hold": 8,
+   "max_possible": 8,
+   "vs_golfdoc": 2
+  },
+  {
+   "rank": "T37",
+   "call_sign": "BOB Burnt Orange Boys",
+   "points": 6,
+   "live_points_if_current_scores_hold": 6,
+   "max_possible": 6,
+   "vs_golfdoc": 0
+  },
+  {
+   "rank": "T37",
+   "call_sign": "CDog",
+   "points": 6,
+   "live_points_if_current_scores_hold": 6,
+   "max_possible": 6,
+   "vs_golfdoc": 0
+  },
+  {
+   "rank": "T37",
+   "call_sign": "Dr. Stag",
+   "points": 6,
+   "live_points_if_current_scores_hold": 6,
+   "max_possible": 6,
+   "vs_golfdoc": 0
+  },
+  {
+   "rank": "T37",
+   "call_sign": "Epic Picks",
+   "points": 6,
+   "live_points_if_current_scores_hold": 6,
+   "max_possible": 6,
+   "vs_golfdoc": 0
+  },
+  {
+   "rank": "T37",
+   "call_sign": "Farmvoy",
+   "points": 6,
+   "live_points_if_current_scores_hold": 6,
+   "max_possible": 6,
+   "vs_golfdoc": 0
+  },
+  {
+   "rank": "T37",
+   "call_sign": "GOAT 🐐",
+   "points": 6,
+   "live_points_if_current_scores_hold": 6,
+   "max_possible": 6,
+   "vs_golfdoc": 0
+  },
+  {
+   "rank": "T37",
+   "call_sign": "GOLFDOC",
+   "points": 6,
+   "live_points_if_current_scores_hold": 6,
+   "max_possible": 6,
+   "vs_golfdoc": 0
+  },
+  {
+   "rank": "T37",
+   "call_sign": "Herb",
+   "points": 6,
+   "live_points_if_current_scores_hold": 6,
+   "max_possible": 6,
+   "vs_golfdoc": 0
+  },
+  {
+   "rank": "T37",
+   "call_sign": "Iceman",
+   "points": 6,
+   "live_points_if_current_scores_hold": 6,
+   "max_possible": 6,
+   "vs_golfdoc": 0
+  },
+  {
+   "rank": "T37",
+   "call_sign": "King Of The Castle",
+   "points": 6,
+   "live_points_if_current_scores_hold": 6,
+   "max_possible": 6,
+   "vs_golfdoc": 0
+  },
+  {
+   "rank": "T37",
+   "call_sign": "Marve",
+   "points": 6,
+   "live_points_if_current_scores_hold": 6,
+   "max_possible": 6,
+   "vs_golfdoc": 0
+  },
+  {
+   "rank": "T37",
+   "call_sign": "Megatron",
+   "points": 6,
+   "live_points_if_current_scores_hold": 6,
+   "max_possible": 6,
+   "vs_golfdoc": 0
+  },
+  {
+   "rank": "T37",
+   "call_sign": "Ronsboys",
+   "points": 6,
+   "live_points_if_current_scores_hold": 6,
+   "max_possible": 6,
+   "vs_golfdoc": 0
+  },
+  {
+   "rank": "T37",
+   "call_sign": "Stark Naked",
+   "points": 6,
+   "live_points_if_current_scores_hold": 6,
+   "max_possible": 6,
+   "vs_golfdoc": 0
+  },
+  {
+   "rank": "T51",
+   "call_sign": "Apple",
+   "points": 4,
+   "live_points_if_current_scores_hold": 4,
+   "max_possible": 4,
+   "vs_golfdoc": -2
+  },
+  {
+   "rank": "T51",
+   "call_sign": "The Cuban Doc",
+   "points": 4,
+   "live_points_if_current_scores_hold": 4,
+   "max_possible": 4,
+   "vs_golfdoc": -2
+  },
+  {
+   "rank": "T53",
+   "call_sign": "Dr AK21",
+   "points": 2,
+   "live_points_if_current_scores_hold": 2,
+   "max_possible": 2,
+   "vs_golfdoc": -4
+  },
+  {
+   "rank": "T53",
+   "call_sign": "Industrial Rehab",
+   "points": 2,
+   "live_points_if_current_scores_hold": 2,
+   "max_possible": 2,
+   "vs_golfdoc": -4
+  }
+ ]
+}
