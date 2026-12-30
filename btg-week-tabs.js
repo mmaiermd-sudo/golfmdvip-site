@@ -1,7 +1,8 @@
 /* Beat the GolfDoc week tabs. Call signs only. */
 (function (root) {
   var HASH_TO_TAB = {
-    '#standings': 'current',
+    '#standings': 'bowl-week',
+    '#bowl-week-standings': 'bowl-week',
     '#week-16-results': 'current',
     '#week-16-winners': 'current',
     '#team-standings': 'current',
@@ -14,6 +15,7 @@
     '#week-12-results': 'week-12'
   };
   var TAB_TO_HASH = {
+    'bowl-week': '#bowl-week-standings',
     current: '#week-16-results',
     season: '#season-standings',
     'week-15': '#week-15-results',
@@ -94,7 +96,7 @@
     standings.setAttribute('data-btg-tabs', '1');
     standings.classList.add('js-ready');
 
-    var initial = tabFromHash(location.hash) || 'current';
+    var initial = tabFromHash(location.hash) || 'bowl-week';
     activate(standings, initial);
 
     standings.addEventListener('click', function (event) {
