@@ -41,6 +41,8 @@ h3{font-size:1.2rem}
 .nav{display:flex;gap:4px;flex-wrap:wrap}
 .nav a{color:#E9F2EC;text-decoration:none;font-family:var(--head);text-transform:uppercase;letter-spacing:.08em;font-size:.92rem;padding:8px 12px;border-radius:8px}
 .nav a:hover,.nav a[aria-current=page]{color:var(--green-xdk);background:var(--gold)}
+.nav a.nav-live{color:var(--gold-lt)}
+.nav a.nav-live:hover,.nav a.nav-live[aria-current=page]{color:var(--green-xdk);background:var(--gold)}
 .nav-toggle{display:none;background:none;border:2px solid var(--gold);color:var(--gold);border-radius:8px;padding:6px 10px;font-size:1.1rem}
 @media (max-width:820px){
   .nav-toggle{display:block}
@@ -386,3 +388,19 @@ table.results{width:100%;border-collapse:collapse;background:var(--card);border:
 @media (min-width:700px){
   .picks-contrib:has(> figure:nth-child(2)){grid-template-columns:1fr 1fr}
 }
+
+/* Watch Live page + Cotton Bowl week banner */
+.live-banner{background:var(--gold);color:var(--green-xdk);border-bottom:3px solid var(--green-xdk)}
+.live-banner .wrap{display:flex;align-items:center;justify-content:center;min-height:40px;padding-top:8px;padding-bottom:8px}
+.live-banner p{margin:0;text-align:center;font-size:.92rem;font-weight:600;line-height:1.35}
+.live-banner a{color:var(--green-xdk);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.live-banner a:hover{color:var(--green-dk)}
+.live-watch{max-width:960px}
+.live-player{position:relative;aspect-ratio:16/9;background:#000;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:2px solid rgba(201,151,0,.6)}
+.live-player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.live-also,.live-note{margin:14px 0 0;color:var(--muted)}
+.live-also a{font-weight:600}
+.live-schedule{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.live-schedule li{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow)}
+.live-when{display:block;font-family:var(--head);text-transform:uppercase;letter-spacing:.08em;color:var(--gold-dk);font-size:.88rem;margin-bottom:6px}
+.live-schedule strong{display:block;color:var(--green-dk);font-size:1.05rem;line-height:1.4}
